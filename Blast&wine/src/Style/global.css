@@ -6,7 +6,8 @@
 }
 :root{
     --Font-body: "Inter", sans-serif;  
-    --Font-Tittle:;
+    --Font-h2: "Broske";
+    --Font-h1:"Meqanor";
 
     --color--1:#230E0F;
     --color-2:#2F0410;
@@ -14,4 +15,13 @@
     ---color-4:#4D0C0C;
     --color-5:#F2DCC2;
     --color-6:#FFFFFF:
+}
+/* Exportando fontes */
+@font-face {
+    font-family: "Broske";
+    src: url(../assets/fonts/Broske.otf);
+}
+@font-face{
+    font-family: "Meqanor";
+    src: url(../assets/fonts/);
 }

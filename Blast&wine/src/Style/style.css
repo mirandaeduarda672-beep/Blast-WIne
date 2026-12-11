@@ -1,0 +1,8 @@
+@import url(./global.css);
+
+h2{
+    font-family: var(--Font-h2);
+}
+h1{
+    font-family: var(--Font-h1);
+}
