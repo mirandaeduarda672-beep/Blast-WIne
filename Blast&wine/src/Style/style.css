@@ -1,11 +1,105 @@
 @import url(./global.css);
-.nav-entre-section a{
-    font-family: var(--Font-1);
-    color: var(--color-6);
+
+body {
+    background-color: var(--color-1);
+    margin: 0;
+}
+
+header {
+    background-color: var(--color-1);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px; 
+}
+
+.nav-header{
+    background-color: var(--color-6);
+    width: 991px;
+    height: 71px;
+    border-radius: 20px;
+    padding: 0 60px; 
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 45px;
+}
+
+.nav-header a {
+    font-family: var(--Font-2);
+    color: var(--text-color);
     text-decoration: none;
 }
-.Primeira-section h1{
-    font-family: var(--Font-1);
-    color: var(--color-6);
 
+
+.our-characteristics {
+    background-color:  var(--color-1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.our-characteristics h1 {
+    font-family: var(--Font-2);
+    color: var(--color-5);
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+.our-characteristics img {
+    width: 100%;
+    height: auto;
+}
+
+.Menu {
+    background-color: var(--color-6);
+    padding: 60px 20px; 
+}
+
+.Menu h2 {
+    font-family: var(--Font-2);
+    color: var(--text-color);
+    text-align: center;
+    margin: 0 0 40px 0;
+}
+
+.Menu-components {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.Menu-components > div {
+    background-color: #1d0e0e;
+    border: 1px solid var(--color-1);
+    border-radius: 10px;
+    padding: 25px 22px; 
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Menu-components h3 {
+    font-family: var(--Font-2);
+    color: var(--text-color);
+    font-weight: normal;
+    text-align: center;
+    margin: 0;
+}
+
+.Menu-components img {
+    height: 115px;
+    width: auto;
+    margin: 15px 0;
+}
+
+.Menu-components p {
+    font-family: var(--Font-body);
+    color: var(--text-color);
+    font-size: 0.85rem;
+    margin: 0 0 20px 0;
 }

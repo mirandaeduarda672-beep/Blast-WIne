@@ -3,18 +3,21 @@
     border: 0;
     padding: 0;
     box-sizing: border-box;
+    
 }
+
 :root{
     --Font-body: "Inter", sans-serif;  
     --Font-2: "Broske";
     --Font-1: "Meqanor";
 
-    --color--1:#230E0F;
+    --color-1:#230E0F;
     --color-2:#2F0410;
     --color-3:#541625;
-    ---color-4:#4D0C0C;
+    --color-4:#4D0C0C;
     --color-5:#F2DCC2;
-    --color-6:#FFFFFF:
+    --color-6:#170409;
+    --text-color:#FFFFFF;
 }
 /* Exportando fontes */
 @font-face {
