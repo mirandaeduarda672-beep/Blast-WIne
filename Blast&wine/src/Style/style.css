@@ -1,7 +1,7 @@
 @import url(./global.css);
 
 body {
-    background-color: var(--color-1);
+    background-color: var(--color-6);
     margin: 0;
 }
 
@@ -9,15 +9,15 @@ header {
     background-color: var(--color-1);
     display: flex;
     justify-content: center;
-    padding: 40px 20px; 
+    padding: 40px 20px;
 }
 
-.nav-header{
+.nav-header {
     background-color: var(--color-6);
     width: 991px;
     height: 71px;
     border-radius: 20px;
-    padding: 0 60px; 
+    padding: 0 60px;
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -32,7 +32,7 @@ header {
 
 
 .our-characteristics {
-    background-color:  var(--color-1);
+    background-color: var(--color-1);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -41,7 +41,7 @@ header {
 .our-characteristics h1 {
     font-family: var(--Font-2);
     color: var(--color-5);
-    font-size: 1.2rem;
+    font-size: 25px;
     font-weight: normal;
     margin: 0;
 }
@@ -52,32 +52,40 @@ header {
 }
 
 .Menu {
+    border-top: 1px solid #4a1c1c;
+    border-bottom: 1px solid #4a1c1c;
     background-color: var(--color-6);
-    padding: 60px 20px; 
+    padding: 100px 20px;
 }
 
 .Menu h2 {
     font-family: var(--Font-2);
     color: var(--text-color);
+    font-size: 50px;
+    font-weight: normal;
     text-align: center;
-    margin: 0 0 40px 0;
+    margin: 0 0 70px 0;
 }
 
 .Menu-components {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 35px;
+    gap: 60px 70px;
     max-width: 1100px;
     margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    align-items: stretch;
+
 }
 
-.Menu-components > div {
+.Menu-components>div {
     background-color: #1d0e0e;
     border: 1px solid var(--color-1);
     border-radius: 10px;
-    padding: 25px 22px; 
-    width: 320px;
+    padding: 25px 22px;
+    width: 310px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -89,17 +97,233 @@ header {
     font-weight: normal;
     text-align: center;
     margin: 0;
+    font-size: 24px;
 }
 
 .Menu-components img {
-    height: 115px;
+    height: 155px;
+    /* Deixa todas as bebidas com a mesma altura visual */
     width: auto;
-    margin: 15px 0;
+    /* Mantém a proporção natural sem encolher */
+    margin: -5px 0 15px 0;
+    /* Sobe um pouco a imagem para ficar mais perto do título */
+    object-fit: contain;
 }
 
 .Menu-components p {
     font-family: var(--Font-body);
     color: var(--text-color);
-    font-size: 0.85rem;
+    font-size: 14px;
     margin: 0 0 20px 0;
+    font-weight: 200;
+    min-height: 95px;
 }
+
+.preco {
+    width: 100%;
+    text-align: center;
+    padding-top: 18px;
+    border-top: 1px solid #4a1c1c;
+    /* Faz a linha vermelha acima do preço */
+    font-family: var(--Font-2);
+    color: var(--text-color);
+    font-size: 20px;
+}
+
+.Miranda-history {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 136px;
+    padding: 100px 40px;
+    background-image: url("../assets/images/Sombra.svg");
+    background-position: top center;
+    /* Cola a sombra exatamente abaixo da linha vermelha superior */
+    background-size: 100% auto;
+    /* Faz a sombra ocupar toda a largura da tela sem deformar */
+    background-repeat: no-repeat;
+}
+
+.Miranda-history p {
+    font-family: var(--Font-body);
+    color: var(--text-color);
+    letter-spacing: 0.1em;
+    opacity: 0.85;
+    font-size: 24px;
+    max-width: 560px;
+    width: 100%;
+    font-weight: 200;
+    margin-bottom: 48px;
+    /* Aumenta o espaço até ao parágrafo como no Figma */
+
+}
+
+.Miranda-history h2 {
+    font-family: var(--Font-1);
+    color: var(--text-color);
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 32px;
+}
+
+.Miranda-history p strong {
+    font-weight: 600;
+}
+
+.Miranda-history img {
+    width: 340px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    flex-shrink: 0;
+    /* Impede a imagem de ser esmagada ou cortada */
+}
+
+.restaurant-history {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 60px 0 80px 140px;
+    border-top: 1px solid #4a1c1c;
+    border-bottom: 1px solid #4a1c1c;
+}
+
+.restaurant-history p {
+    font-family: var(--Font-body);
+    color: var(--text-color);
+    letter-spacing: 0.1em;
+    opacity: 0.85;
+    font-size: 24px;
+    max-width: 500px;
+    width: 100%;
+    font-weight: 200;
+    margin-bottom: 48px;
+    /* Aumenta o espaço até ao parágrafo como no Figma */
+
+}
+
+.restaurant-history img {
+    display: flex;
+    width: 821px;
+    height: 653px;
+    justify-content: flex-end;
+    margin-top: -10px;
+    padding: 60px 0 80px 140px;
+    margin: 0;
+
+}
+
+.restaurant-history h2 {
+    font-family: var(--Font-1);
+    color: var(--text-color);
+    font-size: 40px;
+    font-weight: normal;
+    margin: 0 0 36px 0;
+}
+footer {
+    background-color: var(--color-6);
+    padding: 80px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+}
+
+.footer-left,
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+footer h2 {
+    font-family: var(--Font-1);
+    color: var(--text-color);
+    font-size: 36px;
+    font-weight: normal;
+    margin: 0 0 24px 0;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer li {
+    font-family: var(--Font-body);
+    color: var(--text-color);
+    font-size: 24px;
+    font-weight: 200;
+    line-height: 2;
+    opacity: 0.85;
+}
+
+footer .happy-hour {
+    background-color: #0d0505;
+    padding: 18px 24px;
+    border-radius: 10px;
+    margin-top: 24px;
+    display: inline-block;
+    opacity: 1;
+}
+
+.social-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px 40px;
+    max-width: 480px;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 210px;
+}
+
+.social-item img {
+    width: 44px;
+    height: 44px;
+}
+
+.social-item span {
+    font-family: var(--Font-body);
+    color: var(--text-color);
+    font-size: 24px;
+    font-weight: 200;
+    line-height: 1.3;
+    opacity: 0.85;
+}
+
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.payment-methods img {
+    height: 30px;
+    width: auto;
+}
+
+footer nav {
+    background-color: #0d0505;
+    padding: 20px 36px;
+    border-radius: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 36px;
+    align-self: flex-start;
+}
+
+footer nav a {
+    font-family: var(--Font-2);
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 16px;
+}
+
