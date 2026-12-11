@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Font-body: "Inter", sans-serif;  
+    --Font-Tittle:;
+
+    --color--1:#230E0F;
+    --color-2:#2F0410;
+    --color-3:#541625;
+    ---color-4:#4D0C0C;
+    --color-5:#F2DCC2;
+    --color-6:#FFFFFF:
+}
